@@ -1,0 +1,24 @@
+# Model weights (auto-downloaded on first run)
+*.pt
+*.onnx
+*.engine
+
+# Output videos
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Ultralytics / YOLO run artifacts
+runs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
